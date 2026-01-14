@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "ClinicManagement.BLL": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

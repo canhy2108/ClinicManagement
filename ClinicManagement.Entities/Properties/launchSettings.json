@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "ClinicManagement.Entities": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
